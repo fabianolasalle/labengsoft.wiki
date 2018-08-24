@@ -5,6 +5,3 @@
 * Deve possuir um cadastro de pacotes para o transporte, no qual devem ser informado o tipo, dimensões e peso da embalagem, bem como o tipo de entrega a ser realizada.
 * Deve contar com função de despacho de pacotes que gere o código de rastreio e adicione o(s) pacote(s) na lista de pacotes para entrega.
 * Geração de lista de pacotes para entrega: adiciona em uma lista os pacotes separados para entrega
-
-***
-## Requisitos Não Funcionais
