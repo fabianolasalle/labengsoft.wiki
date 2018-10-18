@@ -1,5 +1,6 @@
 ## Requisitos Funcionais
 **[R1]** O sistema deve possuir um CRUD para a inserção remoção e alteração de cadastro de pessoas que serão remetentes ou destinatários de pacotes
+
 **[R2]** O cadastro de pessoas deverá apresentar os campos:
 **[R2.1]** Campo nome, o qual pode aceitar nomes de até 60 caracteres.
 **[R2.2]** Campo CPF ou CNPJ validado de acordo com função de validação usada pela Receita Federal.
