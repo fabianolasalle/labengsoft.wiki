@@ -30,6 +30,7 @@
 **[R6.2]** Campo peso como um número de até quatro dígitos.
 
 **[R6.3]** Dimensões com 3 campos com até 4 dígitos cada para inserção das informações de altura, largura e profundidade.
+
 **[R6.4]** Caixa de seleção ou cadastro de uma Pessoa como Destinatário.
 
 **[R6.5]** Caixa de seleção ou cadastro de uma Pessoa como Remetente.
