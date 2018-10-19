@@ -1,4 +1,4 @@
-##Requisitos Funcionais
+## Requisitos Funcionais
 **[R1]** O sistema deve possuir um CRUD para a inserção, remoção e alteração de cadastro de pessoas que serão remetentes ou destinatários de pacotes
 **[R2]** O cadastro de pessoas deverá apresentar os campos:
 **[R2.1]** Campo nome, o qual pode aceitar nomes de até 60 caracteres.
@@ -38,7 +38,7 @@
 **[R10]** O sistema deve possuir uma tela de busca de pacotes despachados dado um número de rastreio que deve se comunicar com os correios para obter a informação.
 
 
-##Requisitos não-funcionais:
+## Requisitos não-funcionais:
 **[R1]** Deve estar disponível para utilização ao menos 16 horas por dia
 **[R2]** Deve possuir comunicação em tempo real com o sistema dos Correios para envio de postagens e consultas de rastreamento e CEP
 **[R3]** Deve armazenar dados históricos de postagens para consultas eventuais
