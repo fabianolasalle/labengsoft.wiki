@@ -1,4 +1,4 @@
-## Requisitos Funcionais
+## Requisitos Funcionais:
 
 **[R1]** O sistema deve possuir um CRUD para a inserção, remoção e alteração de cadastro de pessoas que serão remetentes ou destinatários de pacotes
 
